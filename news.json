@@ -1,44 +1,94 @@
-[
- {
-  "t": "멈추지 못하고 차량 3대 연달아…눈길에 잇단 교통사고 - SBS 뉴스",
-  "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iSHZEOVZTYk1aTkxhbDliNTBvRWVXa2tlRnpsRGNQRC1jWnZldFZoVGdpQlVtMzdoM2xWU294cjVIbTlZZDR5S3p0bE1qNGFVZVI1Um9CQjFJUTJCd1p0aExkVWdpMmlkNkHSAWZBVV95cUxNLWdqN0pvR2lGbWdVMGFBNi1xU2poaWtULVdSVkJPVm1Vb0lhLUZIaHNnNXRaU1Q5NDc2NVE2Z0RONzFLb1kybVlaQ2twc3MyRm5Nd01MSWhSdk0yMDNrZlJaQWZWWHc?oc=5",
-  "d": "2026-12-27",
-  "c": "사건사고",
-  "s": "진도 앞바다 벙커C유 422㎘ 유출 추산"
- },
- {
-  "t": "시흥 신천동 아파트서 불…1명 심정지 - 인천일보",
-  "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hU1hxRW9jYnRnNld1SDhOajFyNzJ3Z2k1VlhJVFMwcHBkb2tVYTZJWnhWc2xBTGtVaEcycC1QallCa1ZWTjg3Si14ZjU0dGtkOTM5ZzJTNXk2eTJLZ0VQa3h0M3RWYzB2ckI2MksyRVI?oc=5",
-  "d": "2026-12-26",
-  "c": "사건사고",
-  "s": "사동항 북방파제 안에 어선 전복"
- },
- {
-  "t": "성탄 연휴 원주·횡성서 잇단 교통사고…8명 중경상(종합) - 연합뉴스",
-  "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RTjB5R0pMektEWVN1TWp2TDl2QXEzN3N4akdfX2Ftc01MWE1QbGpub0U2eHNxY3NiMEpqaFNwNnFieU9vNTZCS1NzUDFtUHZxRDRiZlJOd3NzYTTSAWBBVV95cUxNSFk3REVpNjZYSDJfVzViZUNhU0FKeW13UlVfOG54WGNWMm1ZQ1IySDdhcUZDbUN3Q3RCX0lVbzN1SWhrZzFHLXFNRkZNS0JEOERBRFMzLTZzNVBmV3Rya1U?oc=5",
-  "d": "2026-12-26",
-  "c": "사건사고",
-  "s": "해경, 성탄절에 폐그물 걸린 오리 구조"
- },
- {
-  "t": "영동고속도로서 잇따라 추돌 사고…홍천서 작업 중 화상 입기도 - 강원도민일보",
-  "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yRGVKRVpubTltMWNJMjRoX3dneVg3VFVTMHhWbS1nYVBWMEltZktWSmNQcFltTU5CWDdVMjA4WHVxT0gxdm5tY3lGa01EMDJhcWYycjZlWVhGSUxuV1lKV3JIazk3a1RL?oc=5",
-  "d": "2026-12-26",
-  "c": "과학",
-  "s": "제임스웹 망원경 발사 5년, 천문학계에 준 선물 다섯 가지"
- },
- {
-  "t": "자녀 태운 30대 여성 만취운전, 1월 홍성 이어 대전서 26일 밤 또 일어나 - 이세종경제",
-  "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hQmpFRGU0cF93OWE1bW5PRHJPRk9BRWNCSmlhSUdkS1J4TmlkS0x1U2pHSzZYOVR2T1pyZVBjQW1rQkJ3YkJ1dWtjY2xYS011NTZQQ0pkTTVNZjVWZVBQeGFobFY2bmNpaUZFWA?oc=5",
-  "d": "2026-12-26",
-  "c": "스포츠",
-  "s": "손흥민이 10년간 해낸 게 이 정도였나…이강인 향한 스페인 언론의 냉정한 평가"
- },
- {
-  "t": "성탄절 연휴 영동고속도로 연쇄 추돌사고…8명 부상 - 한국경제",
-  "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mRVFidmtlNTRwbjBveHVOUWtxV005RTFFZnB3UHhJSVNneHVmWlRnRERzWUVLV0gwLWRhY0Q1QUkyMllFWHR5UUhObGxueXJQMlF2TUpZX0JIZw?oc=5",
-  "d": "2026-12-26",
-  "c": "미담",
-  "s": "로이킴, 가요제 대상 상금 음악 시작하는 어린 친구들을 위해 기부"
- }
-]
+{
+ "items": [
+  {
+   "t": "멈추지 못하고 차량 3대 연달아…눈길에 잇단 교통사고 - SBS 뉴스",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iSHZEOVZTYk1aTkxhbDliNTBvRWVXa2tlRnpsRGNQRC1jWnZldFZoVGdpQlVtMzdoM2xWU294cjVIbTlZZDR5S3p0bE1qNGFVZVI1Um9CQjFJUTJCd1p0aExkVWdpMmlkNkHSAWZBVV95cUxNLWdqN0pvR2lGbWdVMGFBNi1xU2poaWtULVdSVkJPVm1Vb0lhLUZIaHNnNXRaU1Q5NDc2NVE2Z0RONzFLb1kybVlaQ2twc3MyRm5Nd01MSWhSdk0yMDNrZlJaQWZWWHc?oc=5",
+   "d": "2026-12-27",
+   "c": "사건사고",
+   "s": "진도 앞바다 벙커C유 422㎘ 유출 추산"
+  },
+  {
+   "t": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상 - 경기일보",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZUGVjc1c4dmk5Vk1PRDJ1UEhVZU1FeUhDRkluMW1WUTJnTlc3SW9VWDRKVGJpd091NnhWcldqY1NfZTNycF9zVS1IUkFwSTJvbTlyM1lqaEZYNDA?oc=5",
+   "d": "2026-12-26",
+   "c": "사건사고",
+   "s": "성남 여수터널서 1시간 새 잇단 추돌사고로 4명 부상"
+  },
+  {
+   "t": "제설차도 넘어진 폭설… 제주·전남광주 눈길 사고로 피해 잇따라 - 한국일보",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9odEFVYmVkSjFsYjU1Nk82amdBanFPeWswdFdzN19ZNDZnc3JOUHljelc1dklZUVlkeldxREFmSUlQdG9MUFR1cTh2N1ZIZmMwR1hHWmJndmU5ZWJYczhRODh6Y1p4X3A3YTAtWHdn0gFzQVVfeXFMT1RjVjlGTG5WeEg5c09oU1BZLXF0MmRiWUpPZzJsRUFGWExEU19ha0Ixb3ZYSlJPVTJodXplVDFVWlI5VENkLVB5aDVNZV9kem9tQVVrMHFHYXVZLVBZVjMwSVQwNFZKcThTSk44dlR1ckxtYw?oc=5",
+   "d": "2026-12-26",
+   "c": "사건사고",
+   "s": "제설차도 넘어진 폭설로 제주와 전남광주에 눈길 사고 피해 잇따라"
+  },
+  {
+   "t": "사동항 북방파제 안에 어선 전복 - 울진신문",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vd1ZrM2oxV0tJblcwS2ZERThncnVJNTRjLW42VUNaMEJzMjNGY1RwYzVtcS1wWFZHT1E5dkh1ZjBULU9WYzd4dVFWeW0wYVoya1I5MzhJdlEwT0JKNUo3RTVkSzg1cWcyUlNFNQ?oc=5",
+   "d": "2026-12-26",
+   "c": "사건사고",
+   "s": "사동항 북방파제 안에 어선 전복"
+  },
+  {
+   "t": "진도 앞바다 벙커C유 422㎘ 유출 추산 - 더리포트",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hTmxJaFBManNzdmxYYnYtZXZickRtLUt6a1NZRWwyalJYaGRVbmVZSE5qa1VjNHBwT05vYzBGTUhvMWRIRXQ1TTlYU3ZfTTk0VHJHeDJFaDg5SHpLNnZfZEVZQnBZc01JczQtMjBn?oc=5",
+   "d": "2026-12-26",
+   "c": "사건사고",
+   "s": "진도 앞바다 벙커C유 422㎘ 유출 추산"
+  },
+  {
+   "t": "장흥 주택 화재로 어린 삼남매 ‘성탄절 비극’…당국, 합동감식 - 시사저널",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Fd19ndFhXbUFYMFB5cU9YajFuMi1yQzRHOWRmNjdFaHppbEp0THc0dVNMZlJaRGVhbUhZSzdKTmVLY256NERadDVmMndLY0Q4clNfUHBlNHQ1RlJjTmdDb0l0c1U2QlB3YzVaczhoY9IBc0FVX3lxTFAxN1ZGWDVMRnF0WnMwWVpscmsxUUVPN3l2M3Z5T2txbzN2VVFLak5KSlVrbmcwa3VqZXVMLTZIdVVKajRrbTZWUXVkaVB3NUdNdlpCN3JMaVVkWGhfOHk2ZnlWNGNOUkxyQ2RIa2xMaU1xZmc?oc=5",
+   "d": "2026-12-26",
+   "c": "사건사고",
+   "s": "장흥 주택 화재로 어린 삼남매가 사망하여 당국이 합동감식 진행"
+  },
+  {
+   "t": "제임스웹 망원경 발사 5년, 천문학계에 준 선물 다섯 가지 - 디지털포커스",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQVBHbE5tckxjdFByRjlEU2VYRVBEZEdNNkR5ODZwVnBWOEJDRDVGRFVBN3hSeURGNE5UUWRWMm1INU55VWlsZDhlTzdzLWRSSlIzeWp1Q1ZFNUhvOTR3NzZRZUZwQmo0LWEybTQxTXI?oc=5",
+   "d": "2026-12-26",
+   "c": "과학",
+   "s": "제임스웹 망원경 발사 5년을 맞아 천문학계에 준 선물 다섯 가지 조명"
+  },
+  {
+   "t": "시흥 신천동 아파트서 불…1명 심정지 - 인천일보",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hU1hxRW9jYnRnNld1SDhOajFyNzJ3Z2k1VlhJVFMwcHBkb2tVYTZJWnhWc2xBTGtVaEcycC1QallCa1ZWTjg3Si14ZjU0dGtkOTM5ZzJTNXk2eTJLZ0VQa3h0M3RWYzB2ckI2MksyRVI?oc=5",
+   "d": "2026-12-26",
+   "c": "사건사고",
+   "s": "사동항 북방파제 안에 어선 전복"
+  },
+  {
+   "t": "성탄 연휴 원주·횡성서 잇단 교통사고…8명 중경상(종합) - 연합뉴스",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RTjB5R0pMektEWVN1TWp2TDl2QXEzN3N4akdfX2Ftc01MWE1QbGpub0U2eHNxY3NiMEpqaFNwNnFieU9vNTZCS1NzUDFtUHZxRDRiZlJOd3NzYTTSAWBBVV95cUxNSFk3REVpNjZYSDJfVzViZUNhU0FKeW13UlVfOG54WGNWMm1ZQ1IySDdhcUZDbUN3Q3RCX0lVbzN1SWhrZzFHLXFNRkZNS0JEOERBRFMzLTZzNVBmV3Rya1U?oc=5",
+   "d": "2026-12-26",
+   "c": "사건사고",
+   "s": "해경, 성탄절에 폐그물 걸린 오리 구조"
+  },
+  {
+   "t": "영동고속도로서 잇따라 추돌 사고…홍천서 작업 중 화상 입기도 - 강원도민일보",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yRGVKRVpubTltMWNJMjRoX3dneVg3VFVTMHhWbS1nYVBWMEltZktWSmNQcFltTU5CWDdVMjA4WHVxT0gxdm5tY3lGa01EMDJhcWYycjZlWVhGSUxuV1lKV3JIazk3a1RL?oc=5",
+   "d": "2026-12-26",
+   "c": "과학",
+   "s": "제임스웹 망원경 발사 5년, 천문학계에 준 선물 다섯 가지"
+  },
+  {
+   "t": "자녀 태운 30대 여성 만취운전, 1월 홍성 이어 대전서 26일 밤 또 일어나 - 이세종경제",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hQmpFRGU0cF93OWE1bW5PRHJPRk9BRWNCSmlhSUdkS1J4TmlkS0x1U2pHSzZYOVR2T1pyZVBjQW1rQkJ3YkJ1dWtjY2xYS011NTZQQ0pkTTVNZjVWZVBQeGFobFY2bmNpaUZFWA?oc=5",
+   "d": "2026-12-26",
+   "c": "스포츠",
+   "s": "손흥민이 10년간 해낸 게 이 정도였나…이강인 향한 스페인 언론의 냉정한 평가"
+  },
+  {
+   "t": "성탄절 연휴 영동고속도로 연쇄 추돌사고…8명 부상 - 한국경제",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mRVFidmtlNTRwbjBveHVOUWtxV005RTFFZnB3UHhJSVNneHVmWlRnRERzWUVLV0gwLWRhY0Q1QUkyMllFWHR5UUhObGxueXJQMlF2TUpZX0JIZw?oc=5",
+   "d": "2026-12-26",
+   "c": "미담",
+   "s": "로이킴, 가요제 대상 상금 음악 시작하는 어린 친구들을 위해 기부"
+  }
+ ],
+ "sum": [
+  "장흥 주택 화재로 어린 삼남매가 사망하는 성탄절 비극 발생",
+  "성남 여수터널 및 제주·전남광주 등지에서 폭설과 눈길로 인한 잇단 교통사고 발생",
+  "진도 앞바다에서 벙커C유 422㎘가 유출되는 사고 발생"
+ ],
+ "sd": "2026-12-27"
+}
