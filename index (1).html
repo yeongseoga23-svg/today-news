@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAACFUlEQVR4nO3dsQ3CQBAAQYxoggJIECn9x+RkFEAZpgev9NabmQbug9WF98vr/jzBVue9H8DcBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkSzruu79BiZmA5EIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiuYwcdr09Ro77Z9/Pe8wgG4hEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASARE4q8MEhuIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQulB2TC2XMQUAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgEROJCGYkNRCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASF8qOyYUy5iAgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiJxoYzEBiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMkPTtoXnsgEYXAAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAACFUlEQVR4nO3dsQ3CQBAAQYxoggJIECn9x+RkFEAZpgev9NabmQbug9WF98vr/jzBVue9H8DcBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkSzruu79BiZmA5EIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiuYwcdr09Ro77Z9/Pe8wgG4hEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASARE4q8MEhuIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQulB2TC2XMQUAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgEROJCGYkNRCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASF8qOyYUy5iAgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiJxoYzEBiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMkPTtoXnsgEYXAAAAAASUVORK5CYII=">
+<title>오늘의 특별한 일</title>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9eef0;--paper:#fff;--ink:#18242b;--sub:#5b6a72;--red:#c92a35;--line:#cdd6da;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10181d;--paper:#1a252c;--ink:#edf2f4;--sub:#9fb0b9;--red:#ff6b73;--line:#33434d}}
+:root[data-theme="dark"]{--bg:#10181d;--paper:#1a252c;--ink:#edf2f4;--sub:#9fb0b9;--red:#ff6b73;--line:#33434d}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans KR',sans-serif;line-height:1.65;word-break:keep-all}
+main{max-width:36rem;margin:auto;padding:1.25rem}
+header{background:var(--paper);border-top:14px solid var(--red);text-align:center;padding:1rem;box-shadow:0 6px 0 -2px var(--paper),0 7px 0 -2px var(--line)}
+h1{font:700 1.2rem 'Gowun Batang',serif;margin:0}
+#big{font:700 7rem/1.1 'Gowun Batang',serif;color:var(--red)}
+nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 .5rem}
+button{font:inherit;border:1px solid var(--line);background:none;color:var(--ink);padding:.3rem .9rem;border-radius:2rem;cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+h2{font:700 1.1rem 'Gowun Batang',serif;border-bottom:2px solid var(--ink);margin:1.5rem 0 0}
+article{border-bottom:1px solid var(--line);padding:1rem 0}
+h3{margin:0;font-size:1.05rem}
+p{margin:.35rem 0}
+small,a{color:var(--sub);font-size:.85rem}
+#sum{background:var(--paper);padding:.5rem 1rem .5rem 2.2rem;margin-top:1.5rem}
+input,select{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:.4rem .6rem;min-width:0}
+.bar{display:flex;gap:.5rem}.bar input{flex:1}
+.acc{border-left:4px solid var(--red);padding-left:.75rem}.acc h3{color:var(--red)}
+</style>
+</head>
+<body>
+<main>
+<header><h1>오늘의 특별한 일</h1><div id="big"></div><div id="day"></div></header>
+<ol id="sum" hidden></ol>
+<nav id="nav"></nav>
+<div class="bar"><input id="q" type="search" placeholder="검색 (예: 화재)" aria-label="검색"><select id="date" aria-label="날짜"></select></div>
+<div id="list"></div>
+<p><small>정치 소식은 싣지 않아요. 3시간마다 자동 업데이트돼요. 요약은 AI가 기사 제목만 보고 써서 틀릴 수 있어요.</small></p>
+</main>
+<script>
+let NEWS=[];
+const E=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const $=i=>document.getElementById(i),W="일월화수목금토";
+const kst=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));
+$("big").textContent=kst.getDate();
+$("day").textContent=`${kst.getFullYear()}년 ${kst.getMonth()+1}월 ${W[kst.getDay()]}요일`;
+let cur="전체";
+function draw(){
+ $("nav").innerHTML=["전체",...new Set(NEWS.map(x=>x.c))].map(c=>`<button aria-pressed="${c==cur}">${E(c)}</button>`).join("");
+ let last="",h="";
+ for(const x of NEWS.filter(x=>(cur=="전체"||x.c==cur)&&(!$("date").value||x.d==$("date").value)&&(x.t+x.s).includes($("q").value.trim()))){
+  if(x.d!=last){last=x.d;const[,m,d]=x.d.split("-");h+=`<h2>${+m}월 ${+d}일</h2>`}
+  h+=`<article class="${x.c=="사건사고"?"acc":""}"><h3>${E(x.t)}</h3><p>${E(x.s)}</p><small>${E(x.c)}, </small><a href="${E(x.u)}" target="_blank" rel="noopener">기사 보기</a></article>`;
+ }
+ $("list").innerHTML=h||"<p>해당하는 소식이 없어요.</p>";
+}
+$("nav").onclick=e=>{if(e.target.tagName=="BUTTON"){cur=e.target.textContent;draw()}};
+draw();
+$("q").oninput=$("date").onchange=draw;
+fetch("news.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
+ NEWS=Array.isArray(j)?j:j.items;
+ $("date").innerHTML='<option value="">모든 날짜</option>'+[...new Set(NEWS.map(x=>x.d))].map(d=>`<option>${E(d)}</option>`).join("");
+ if(j.sum){$("sum").hidden=false;$("sum").innerHTML=j.sum.map(s=>`<li>${E(s)}</li>`).join("")}
+ draw();
+}).catch(()=>{$("list").textContent="소식을 불러오지 못했어요. 새로고침해 주세요."});
+</script>
+</body>
+</html>
