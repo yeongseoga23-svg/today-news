@@ -30,12 +30,12 @@ for q in QUERIES:
 
 if items:
     prompt = (
-        "아래 뉴스 제목에서 특별한 소식을 최대 6개 골라줘. 정치, 정당, 선거, 정부 갈등, 광고, 운세는 제외. "
-        "이미 실린 소식과 같은 사건, 서로 같은 사건은 제외. 제목에 없는 내용은 지어내지 마. "
+        "아래 뉴스 제목에서 특별한 소식을 최대 6개 골라줘. 정치, 정당, 선거, 정부 갈등, 광고, 운세, 기관·지자체 홍보, 칼럼, 전망·분석 기사는 제외. 실제로 일어난 특별한 일만. "
+        "이미 실린 소식과 같은 사건, 서로 같은 사건은 제외. 제목에 없는 내용은 지어내지 마. 며칠 지난 사건의 후속 보도는 제외. "
         "sum에는 오늘 제목들 중 정치가 아닌 가장 큰 일 세 가지를 한 줄씩 써줘. 제목에 있는 내용만.\n"
-        '형식: {"picks":[{"i":번호,"c":"사건사고|과학|스포츠|미담","s":"제목만 근거로 한 한 줄 요약"}],"sum":["","",""]}\n'
+        '형식: {"picks":[{"d":"사건이 일어난 날 YYYY-MM-DD. 제목에 25일, 성탄절처럼 단서가 있으면 그 날, 없으면 보도일","고른 후보 제목의 처음 15글자를 그대로 복사","c":"사건사고|과학|스포츠|미담","s":"제목만 근거로 한 한 줄 요약"}],"sum":["","",""]}\n'
         "이미 실림:\n" + "\n".join(x["t"] for x in old[:40]) +
-        "\n후보:\n" + "\n".join(f"{i}. {x['t']}" for i, x in enumerate(items)))
+        "\n후보:\n" + "\n".join(f"{i}. (보도일 {x['d']}) {x['t']}" for i, x in enumerate(items)))
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json"}}
     req = urllib.request.Request(
@@ -47,8 +47,17 @@ if items:
     picks = out["picks"]
     data["sum"] = out["sum"][:3]
     data["sd"] = datetime.now(KST).strftime("%Y-%m-%d")
-    new = [{**items[p["i"]], "c": p["c"], "s": p["s"]}
-           for p in picks[:6] if 0 <= p["i"] < len(items)]
+    new = []
+    for p in picks[:6]:   # 번호 대신 제목으로 짝을 확인
+        found = [x for x in items if len(p["k"]) >= 8 and x["t"].startswith(p["k"])]
+        if found and found[0]["u"] not in [n["u"] for n in new]:
+            x = found[0]
+            pub = datetime.strptime(x["d"], "%Y-%m-%d")
+            try:
+                ok = 0 <= (pub - datetime.strptime(p["d"], "%Y-%m-%d")).days <= 7
+            except (KeyError, ValueError):
+                ok = False
+            new.append({**x, "d": p["d"] if ok else x["d"], "c": p["c"], "s": p["s"]})
     old = sorted(new + old, key=lambda x: x["d"], reverse=True)[:300]
 
 data["items"] = old
