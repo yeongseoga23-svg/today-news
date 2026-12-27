@@ -1,4 +1,4 @@
-import json, os, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import json, os, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
@@ -38,15 +38,25 @@ if items:
         "\n후보:\n" + "\n".join(f"{i}. (보도일 {x['d']}) {x['t']}" for i, x in enumerate(items)))
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json"}}
-    req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
-        json.dumps(body).encode(),
-        {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-    res = json.load(urllib.request.urlopen(req, timeout=90))
-    out = json.loads(res["candidates"][0]["content"]["parts"][0]["text"])
+    def ask():
+        for wait in (0, 20, 60):   # 바쁘면 기다렸다가 다시
+            time.sleep(wait)
+            for model in (MODEL, "gemini-3.1-flash-lite", "gemini-flash-lite-latest"):
+                req = urllib.request.Request(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    json.dumps(body).encode(),
+                    {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+                try:
+                    res = json.load(urllib.request.urlopen(req, timeout=90))
+                    return json.loads(res["candidates"][0]["content"]["parts"][0]["text"])
+                except Exception as e:
+                    print(model, "실패:", e)
+    out = ask()
+    if out is None:
+        print("::warning::AI가 모두 실패해서 이번에는 새 소식을 건너뜁니다")
+        out = {"picks": [], "sum": data.get("sum", [])}
     picks = out["picks"]
     data["sum"] = out["sum"][:3]
-    data["sd"] = datetime.now(KST).strftime("%Y-%m-%d")
     new = []
     for p in picks[:6]:   # 번호 대신 제목으로 짝을 확인
         found = [x for x in items if len(p["k"]) >= 8 and x["t"].startswith(p["k"])]
