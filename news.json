@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "t": "경기 화성 단독주택서 화재‥1명 경상 - MBC 뉴스",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WeDRicVhoY3NrUjVrRDk3R2lpWnl4QTEybnktOGtqeU1vb3hEU21MbDJIelUtMnk1ZHgwRTR0eXdoUDNFUDJvcEpMRzRPeG5OMGlIT3ZDM1hCbVdlejYtVExzOWN2ZXVFWmpzTUdIV2pzcEFDemZpMtIBeEFVX3lxTE43NW9SbVBJbW9keDJyVnMzUEl6ZlQxRTdBTG85eWpWb1E1TFJkTVBuekxsd1ZJSjNRTENNZzJrVTZIV2FiQVB5TVczV0U5d0x5WWMwTnloYy1JMHJQd2RwZUhmcXk4LUl2Rkt0VDl0SmxEeDktTkJVMA?oc=5",
+   "d": "2026-12-30",
+   "c": "사건사고",
+   "s": "경기 화성 단독주택에서 화재가 발생해 1명이 경상을 입음."
+  },
+  {
+   "t": "동해 추암동서 승용차가 신호수 2명 덮쳐…1명 사망·1명 중상 - 강원도민일보",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBITDFFU0FwcE05QUVfTWJja0VLLTZMLVVPT1BvWFY3S0UtYkVMSEVqN2ZqODZLakFhWUhVRF80U2gxLTZoV1lIV3k2WWZ2dGVXN0p3TU9vX3VjSTR2TG15cENOaGxvQkNK?oc=5",
+   "d": "2026-12-29",
+   "c": "사건사고",
+   "s": "동해 추암동에서 승용차가 신호수 2명을 덮쳐 1명이 사망하고 1명이 중상을 입음."
+  },
+  {
+   "t": "전북 익산서 80대 보행자 교통사고로 사망 - 연합뉴스TV",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tWGloNmhrLVBWRUllTTVxVWNyQmd4UnRtaDlJcnM2ZnJ6SUsxTXh6MlkyRjRHTGtWTXdTa0w3UTgzWGFFa1RxSGhoSnhNdXV6aDFQWmxpeHowQ0h0MEdNbW5IQVN4OXc?oc=5",
+   "d": "2026-12-29",
+   "c": "사건사고",
+   "s": "전북 익산에서 80대 보행자가 교통사고로 사망함."
+  },
+  {
+   "t": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M1BTbm83UTZXdWI5ekVrQWNyVmM3ZmZxMlViMjh3Nl9tNGRJaktrNEVTQW9fSXRxdjNPNHhZN3lJWllMQ2F6OEVRbVN3RHhONVlWZTd3?oc=5",
+   "d": "2026-12-29",
+   "c": "사건사고",
+   "s": "예산 화학 공장에서 폭발 후 화재가 발생해 1명이 사망하고 2명이 부상당함."
+  },
+  {
+   "t": "구좌읍 농장 컨테이너서 화재 발생…인명피해 없어 - 제민일보",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13X0x6NjlqcFg2UGEwMXRQS0FrNk1nYThtSm53am0wNEp2TnEtYklGRXBuMEdSaUFRYU8zd2M4Vy1ieHVtVTRzZWVBX1NNd1VfaWxoa0dpVWFyNnk4Uk9uVG9IRTBVWUU?oc=5",
+   "d": "2026-12-29",
+   "c": "사건사고",
+   "s": "구좌읍 농장 컨테이너에서 화재가 발생했으나 인명피해는 없음."
+  },
+  {
    "t": "예산 예당산단 화학물질 제조공장서 폭발·화재…3명 사상 - 굿모닝충청",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTS3Y2a3l4U2xCMTE0ejJ6RXMtVDd0QzV6eEdYX0pPRDEtUkhiVm5DUTBsNVhGUEhSX0Y5VjhTQm9SWDgzQm0xU25wZlVicmRWZUQ5aHBJNW43Z3BuTjJFR2pQbjd6OTdMWnZWV1IxeG9XUQ?oc=5",
    "d": "2026-12-29",
@@ -272,11 +307,18 @@
    "d": "2026-12-26",
    "c": "사건사고",
    "s": "경기 시흥 아파트 화재로 여고생 1명 사망"
+  },
+  {
+   "t": "크리스마스 배달길에 멈춘 25살 청년의 꿈…신호 위반 차량에 참변 - 경남도민일보",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FajRVQW1yVHhTU1oxcEZTNWoza2IySi1TanJ2WWlmOFpZRXYyNUxNR3g1cnNDdjNIcmhGaDBZSE9hLWVBcTVndXg0a3FuRmoySHk1X2hHSlQ3NDdZT3AyR2pYcHZ5NHQ3NkE?oc=5",
+   "d": "2026-12-25",
+   "c": "사건사고",
+   "s": "크리스마스 배달 중 신호 위반 차량에 치여 25세 청년이 숨지는 참변이 발생함."
   }
  ],
  "sum": [
-  "예산 예당산단 화학물질 제조공장서 폭발·화재…3명 사상",
-  "김해 빌라서 화재…70대 숨진 채 발견",
-  "대구 달서구 다세대주택서 불…50대 남성 중상"
+  "크리스마스 배달 중 신호 위반 차량에 치여 25세 청년이 사망함",
+  "동해 추암동에서 승용차가 신호수를 덮쳐 1명이 숨지고 1명이 중상을 입음",
+  "예산 화학 공장 폭발 및 화재로 1명이 사망하고 부상자가 발생함"
  ]
 }
