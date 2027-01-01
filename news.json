@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "t": "지하철 2호선 ‘탈선사고’ 지연…출근길 시민 ‘발 동동’ - JTBC",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FSW9nd1ZYV0hWWVZyeTlnR1JWYl81U0lJT05aWXRDLW90WFVGb1dQQUhIOWZEaUNIdE81RHV0ZEdBLXJPZEdYSDhJbWVZa0djRmVGag?oc=5",
+   "d": "2027-01-02",
+   "c": "사건사고",
+   "s": "지하철 2호선 탈선 사고로 인해 출근길 시민들이 불편을 겪었다."
+  },
+  {
+   "t": "경동맥 찾아보고 수면제 가져온 약사…약혼남 살해 신상 공개 - 국제뉴스",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Cd1ZlRGlzYnNhVjdLOUN5aGRXRnJGRy04bzZSbnZPcDVyeUZCUTdKemJPOG5ILU9leVdDeWdBX2hEb3RocDdHYVkteUhzUWo1LWtzbFpENTdUd1YwRl82OG9fSlJ4VGRPYUFWV3JR?oc=5",
+   "d": "2027-01-02",
+   "c": "사건사고",
+   "s": "약사가 경동맥을 찾아보고 수면제를 가져와 약혼남을 살해한 사건의 신상이 공개됐다."
+  },
+  {
+   "t": "[속보] 이란 마슈하드 거주지 피격….3개 건물 화재 [이란국영TV] - 한국경제",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUF8zaWlOLWd2emlzTHA0Vm04ZjZYMVFUZmVQeTNqajE0ak9VQ1RnTi0yTHZDTU8xWUwxMjgtMVliVXNnTmpvVWtzNk1DUm40cFd3Q3NQZjRGUQ?oc=5",
+   "d": "2027-01-02",
+   "c": "사건사고",
+   "s": "이란 마슈하드 지역의 거주지가 피격되어 3개의 건물에 화재가 발생했다."
+  },
+  {
+   "t": "충남 천안 숙박시설서 화재…인명피해 없어 - 연합뉴스",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IYkZqdzdLMzlsZmh2UnZjN1NUbGowOFBrU1MyeEk4cjJmd2g4ejBKVE94am5VRjlBSC1BM3FWRS1MZjBUcnQ0NDFhelRFNVpXNW9wd245TlhRcEnSAWBBVV95cUxPTU1uRWdRTUV5ZlBLU01FWmNoSXJaRHpfeWdnbXpjX1JkREk0YWNxMkxVWHJLWmdBbEtUaVlfZloyOGYzd2FHd0lRZFM2VXltQVhDd193c09UdUJzdkNySFQ?oc=5",
+   "d": "2027-01-02",
+   "c": "사건사고",
+   "s": "충남 천안의 한 숙박시설에서 화재가 발생했으나 인명피해는 없었다."
+  },
+  {
+   "t": "새해 이틀 만에 돈사 화재…충남 당진서 올해 첫 발생 - 돼지와사람",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kb2twaG9weU1sOGROT096TWZNcjdXSEgwSUQzdDBJRnUya090Rm5VRWVMdXVRc0c2eUJiZjAyTjZzNjFtbVpUUG9kWEgxb0pCRzVXM1Z3blA0R09xVGo4MGJ5cl8?oc=5",
+   "d": "2027-01-02",
+   "c": "사건사고",
+   "s": "충남 당진에서 새해 들어 이틀 만에 올해 첫 돈사 화재가 발생했다."
+  },
+  {
+   "t": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\" - 연합뉴스",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYkFWdGVLWjhtQzFqdDF6R0JnNW84aFNJUlJmbjRCbTNhdkMtMlhyU01VZ0FJczB6OERtQVJVRThPNEJoNktUWGlDYzhjQnEtRkk1eVJSdzRUZknSAWBBVV95cUxPRmNYWXI5bjVPR2RfSGpXVHFFX241amV6SUdMSnpvcFBHVjRISFR3bmUyeUJ2dFg1TXRudXBPT2o0UExucUhPanJGdUpaaWFGTEl0d0Y2OE1BM0c3ZmptOWs?oc=5",
+   "d": "2027-01-02",
+   "c": "사건사고",
+   "s": "한밤중 영종도 복합리조트에서 전기적 요인으로 추정되는 화재가 발생했다."
+  },
+  {
    "t": "한파 속 산에서 자던 9세 아이 구조…새해 첫날 강원서 사고 속출 - 머니투데이",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fUGU1RjExUmI5VFlyajBCajBiSEVyNnVIeVpOMXZKOHJLTVJ6bnRVVGhxTHpycU81SHpuS19qRUJfY3JxOGo0QjZWa2hQaTZOb2tUNU9US0ZYR2g5dTlxenZMdzFfQ05nb1A00gFwQVVfeXFMTUVBZHNoU1lRbXlxY1Yyc20tZUdCQk9abXpnb0NCTkMyMmVUc1ZlaGdJWkxic0NFX0VwaXdLQU9xWXYwUExnVmFLcldsbnRSZ0pNYmZkRVRSX2RrVzczb2t0cWdNY0xTcVpJNUxDQVpHUA?oc=5",
    "d": "2027-01-01",
@@ -632,8 +674,8 @@
   }
  ],
  "sum": [
-  "한파 속 산에서 자던 9세 아이가 구조됨",
-  "대구 수성IC 교차로서 시내버스 등 4중 추돌사고 발생",
-  "세종시 조치원서 지인에게 흉기를 휘두른 30대가 구속됨"
+  "지하철 2호선 탈선 사고로 출근길 시민들이 큰 불편을 겪었다.",
+  "약혼남을 살해한 혐의를 받는 약사의 신상이 공개되었다.",
+  "이란 마슈하드 거주지가 피격되면서 3개 건물에 화재가 발생했다."
  ]
 }
